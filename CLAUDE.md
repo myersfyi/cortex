@@ -1,90 +1,97 @@
-# [Your App Name]
+# OneFitness
 
-<!-- AI fills this in during onboarding. You don't need to edit this manually. -->
-
-[One-line app description: platform, framework, what it does.]
+iOS app (SwiftUI, iOS 17+) for healthy, active gym-goers. Scans food barcodes for a "healthy or not" verdict, tracks Apple Fitness activity via HealthKit, runs daily streaks, finds local gyms, and lets the user chat with an animal-buddy AI for fitness advice.
 
 ## Folder Map
 
 ```
-your-project/
+cortex/
 ├── CLAUDE.md                  (you are here -- AI reads this first every session)
 ├── docs/
 │   ├── PRD.md                 (product spec: features, priorities, what's done vs planned)
 │   ├── APP_ARCHITECTURE.md    (file map: every file and what it does)
 │   ├── DECISION_LOG.md        (why things are the way they are)
 │   └── INDEX.md               (quick reference to all docs)
-├── src/                       (app source code)
-└── tests/                     (test files)
+├── OneFitness/                (Swift sources)
+│   ├── OneFitnessApp.swift    (app entry)
+│   ├── AppState.swift         (root observable state, services container)
+│   ├── Info.plist             (camera/HealthKit/location strings, Anthropic key slot)
+│   ├── Models/                (data models)
+│   ├── Views/                 (screens grouped by feature)
+│   ├── Services/              (HealthKit, OpenFoodFacts, Claude API, MapKit, streaks)
+│   └── Utils/                 (small helpers)
+├── tests/                     (XCTest)
+└── project.yml                (XcodeGen spec — run `xcodegen generate` to produce OneFitness.xcodeproj)
 ```
 
 ## Task Routing
 
 | If you are asked to... | Read these first | Skip these |
 |------------------------|------------------|------------|
-| Plan what to build next | `docs/PRD.md` | Source code, config files |
-| Fix a bug or crash | `docs/APP_ARCHITECTURE.md` → relevant file(s), `docs/DECISION_LOG.md` | Unrelated feature areas, generated files |
-| Add a new feature | `docs/PRD.md`, `docs/APP_ARCHITECTURE.md`, `docs/DECISION_LOG.md` | Generated files, unrelated areas |
-| Change a config value | Config files only | All source code |
-| Fix UI or styling | `docs/APP_ARCHITECTURE.md` → relevant view/component | Models, services, config |
-| Understand this project | `docs/PRD.md`, `docs/APP_ARCHITECTURE.md`, `docs/DECISION_LOG.md` | Source code (read docs first) |
+| Plan what to build next | `docs/PRD.md` | Source code |
+| Fix a bug in scanner | `OneFitness/Views/Scanner/`, `OneFitness/Services/OpenFoodFactsService.swift`, `OneFitness/Services/HealthScorer.swift` | Other features |
+| Fix a bug in activity | `OneFitness/Views/Activity/`, `OneFitness/Services/HealthKitService.swift` | Other features |
+| Fix a bug in streaks | `OneFitness/Models/Streak.swift`, `OneFitness/Services/StreakStore.swift`, `OneFitness/Views/Streaks/` | Other features |
+| Fix a bug in gyms | `OneFitness/Views/Gyms/`, `OneFitness/Services/GymFinderService.swift` | Other features |
+| Fix a bug in buddy chat | `OneFitness/Views/Buddy/`, `OneFitness/Services/BuddyChatService.swift`, `OneFitness/Models/Buddy.swift` | Other features |
+| Add a new feature | `docs/PRD.md`, `docs/APP_ARCHITECTURE.md`, `docs/DECISION_LOG.md` | Generated files |
+| Tweak permissions / Info.plist | `OneFitness/Info.plist`, `project.yml` | Source code |
 
 ## Do NOT Load
 
-<!-- Large files that waste tokens. AI fills this in during onboarding. -->
-
 | File | Lines | Why to skip |
 |------|-------|-------------|
+| `OneFitness.xcodeproj/**` | generated | Built by XcodeGen — don't hand-edit |
+| `DerivedData/**`, `build/**` | generated | Build output |
 
 ## Session Rituals
 
 ### When the user says "setup"
-- Read `SETUP.md` and follow the onboarding instructions there
-- Ask the user how far along they are, then run the matching tier
+- Read `SETUP.md` and follow the onboarding instructions there.
 
 ### When a session starts
-- Read this file and `docs/PRD.md`
-- If the user asks "what should I work on next?", suggest the highest-priority unbuilt feature from the PRD
-- If picking up from a previous session, check the last entry in `docs/DECISION_LOG.md` for context
+- Read this file and `docs/PRD.md`.
+- If the user asks "what should I work on next?", suggest the highest-priority unbuilt feature from the PRD.
+- If picking up from a previous session, check the last entry in `docs/DECISION_LOG.md` for context.
 
 ### When the user says "wrap up" or "done for today"
-- Update `docs/APP_ARCHITECTURE.md` if any files were created, renamed, or deleted
-- Add entries to `docs/DECISION_LOG.md` for any decisions made this session
-- Update feature statuses in `docs/PRD.md` (building → done, or add new planned features)
-- Suggest committing any uncommitted changes: "Want me to commit these changes?"
-- Generate a brief summary: what was done, what's next
+- Update `docs/APP_ARCHITECTURE.md` if any files were created, renamed, or deleted.
+- Add entries to `docs/DECISION_LOG.md` for any decisions made this session.
+- Update feature statuses in `docs/PRD.md` (building → done, or add new planned features).
+- Suggest committing any uncommitted changes.
 
 ### When the user says "sync my docs" or "update everything"
-- Rescan the entire codebase
-- Update all docs to reflect the current state
-- Report what changed
+- Rescan the entire codebase and update all docs to reflect the current state.
 
 ## Auto-Maintain Rules
 
 After completing any task, automatically:
-- If you created or renamed files → update `docs/APP_ARCHITECTURE.md`
-- If you made an architectural or product decision → add to `docs/DECISION_LOG.md`
-- If you completed a feature → mark it "done" in `docs/PRD.md`
-- If you changed behavior → suggest what to test and offer to write tests
+- Created/renamed files → update `docs/APP_ARCHITECTURE.md`.
+- Architectural/product decision → add to `docs/DECISION_LOG.md`.
+- Feature complete → mark "done" in `docs/PRD.md`.
+- Behavior changed → suggest tests.
 
 ## Conventions
 
 ### Project rules
-<!-- AI fills these in based on your stack. Examples below. -->
-- **Check decisions first**: Read `docs/DECISION_LOG.md` before changing architecture or core behavior.
-- **PRD is the source of truth**: If a feature isn't in `docs/PRD.md`, discuss it before building.
-- **Propose before building**: For structural changes, propose the approach first. Small fixes proceed directly.
+- **Check decisions first**: Read `docs/DECISION_LOG.md` before changing core behavior.
+- **PRD is source of truth**: If a feature isn't in `docs/PRD.md`, discuss it before building.
+- **Propose before building** for structural changes; small fixes proceed directly.
+
+### Swift / SwiftUI
+- Target iOS 17+. SwiftUI for all UI.
+- One root `AppState: ObservableObject` (`@MainActor`) holds long-lived services and is injected via `.environmentObject`. Per-screen ephemeral state stays in `@State` / `@StateObject`.
+- Stateless services are `struct`s; services that publish changes to the UI are `final class` `@MainActor`.
+- Networking via `URLSession`'s async API. No third-party dependencies in v1.
+- Errors surface as a short user-visible string + Console log. Never crash on bad network input.
+
+### Secrets
+- `ANTHROPIC_API_KEY` is read from `Info.plist` at runtime; the committed plist has an empty value. Supply it via an xcconfig or local override before chat works. Never commit a real key.
+- Open Food Facts requires no key.
 
 ### Testing
-- After building a feature, suggest what to test and offer to write tests.
-- Before marking a feature "done" in the PRD, confirm it has basic test coverage or note tests are pending.
-
-### Security
-- Never put API keys, passwords, or secrets directly in code. Use environment variables.
-- If you see hardcoded secrets, flag them immediately and move them to `.env`.
-- Never commit `.env` files, credentials, or private keys.
+- Tests live in `tests/`. Pure logic (`HealthScorer`, `StreakStore`) is the priority for unit tests.
 
 ### Git workflow
-- Commit after each completed feature with a clear, descriptive message.
-- Before risky or experimental changes, suggest creating a branch: `git checkout -b experiment-name`
-- If the user says something broke, offer to revert: `git checkout .` or `git stash`
+- All work for this branch lands on `claude/onefitness-app-D6l71`.
+- Commit after each completed feature with a descriptive message.

@@ -22,11 +22,13 @@ serviceAccountKey.json
 
 # Build artifacts (uncomment your stack)
 # --- iOS ---
-# DerivedData/
-# build/
-# *.xcworkspace/
-# xcuserdata/
-# Pods/
+DerivedData/
+build/
+*.xcworkspace/
+xcuserdata/
+Pods/
+*.xcodeproj/
+OneFitness/Secrets.xcconfig
 
 # --- JavaScript / TypeScript ---
 # node_modules/

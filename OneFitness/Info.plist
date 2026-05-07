@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleName</key>
+    <string>OneFitness</string>
+    <key>CFBundleDisplayName</key>
+    <string>OneFitness</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+
+    <!-- Privacy strings -->
+    <key>NSCameraUsageDescription</key>
+    <string>OneFitness uses your camera to scan food barcodes for the "healthy or not" check.</string>
+    <key>NSHealthShareUsageDescription</key>
+    <string>OneFitness reads steps, active calories, and exercise minutes from Apple Health to show today's activity and feed your streaks.</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>OneFitness does not write to Apple Health.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>OneFitness can use your location to find nearby gyms. You can also enter a ZIP code instead.</string>
+
+    <!-- Anthropic API key — leave empty in committed file. Override via xcconfig or build setting. -->
+    <key>ANTHROPIC_API_KEY</key>
+    <string></string>
+</dict>
+</plist>
