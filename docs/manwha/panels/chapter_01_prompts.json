@@ -1,0 +1,198 @@
+{
+  "chapter": 1,
+  "title": "The Janitor's Son",
+  "default_size": "1024x1536",
+  "default_quality": "medium",
+  "style_anchor": "Korean manwha digital color illustration, vertical scroll format, sharp clean linework like Solo Leveling, dynamic action layouts like Jujutsu Kaisen, cinematic dramatic lighting with strong rim light, atmospheric dust particles in air, slightly desaturated palette with deep blacks, accent colors only molten gold and ink-red smoke, painted shading on cloth and skin, 2D anime-style faces with detailed eyes, no text on image unless explicitly requested, no watermarks, no signatures",
+  "character_locks": {
+    "joon_woo": "Han Joon-woo, 17, slender Korean teen male, 175cm, messy jet-black hair with a single bone-white streak above the right brow, dark brown eyes, pale skin with faint dark circles, small scar on left jaw, wearing a navy Bureau cadet uniform with grey trim and a frayed left sleeve cuff, white undershirt at the collar, scuffed black work boots, small silver locket pendant on a thin cord",
+    "joon_woo_throne_active": "Han Joon-woo, 17, slender Korean teen male, messy jet-black hair with a bone-white streak above the right brow, EYES GLOWING MOLTEN GOLD, flat blank expression, navy frayed cadet uniform, silver pendant floating slightly off chest",
+    "min_ah": "Seo Min-ah, 18, athletic Korean woman, 168cm, undercut bob jet-black with violet-dyed tips at chin length, hazel eyes, light tan skin, a thin pale diagonal scar across her left cheekbone, fitted white Bureau A-rank tunic with crimson piping at collar and cuffs, black tactical pants, knee-high black boots, fingerless gloves, high-collar ink-black cloak whose edges dissolve like ink in water, twin curved daggers with faintly violet blades",
+    "ryu": "Ryu Kang-mok, 36, broad Korean man, 188cm, shaved head with dark stubble, left eye dark, right eye covered by a leather eyepatch traced with a faint gold thread, weathered face with old burn scarring along the right side of his neck, ankle-length charcoal greatcoat with a stylized crown-and-sword Bureau sigil on the left breast, his entire right arm sheathed in articulated obsidian-and-gold plating glowing along the seams",
+    "tae_woo": "Han Tae-woo, 54, average-build Korean man, 170cm with a slight stoop, neatly combed silver-grey hair thinning at the crown, kind dark-brown eyes with deep crow's feet, sun-weathered skin, grey facilities coveralls over a cream long-sleeve shirt, canvas tool belt, name tag at left breast",
+    "joon_ho": "Han Joon-ho, 19, taller and broader Korean young man than Joon-woo, 182cm, jet-black hair swept back, warm slightly hooded dark-brown eyes, navy Bureau cadet uniform with B-rank insignia, carrying a duffel bag, the same silver locket pendant on a thin cord",
+    "herald": "the Lacquer King's Herald, 2.4 meter gaunt humanoid, smooth white porcelain mask with a single vertical crack running from hairline to chin showing pure darkness behind, body fully wrapped in layered crimson silk that trails on the ground like a wedding train soaked black at the hem, SIX arms total: two normal length at the shoulders plus four longer secondary arms emerging from the back at the shoulder blades each wrapped to the wrist in red silk that uncoils into whip-like blades, long eight-fingered hands with lacquered black nails, no feet visible beneath the silk, glides rather than walks"
+  },
+  "panels": [
+    {
+      "id": "01",
+      "size": "1024x1536",
+      "caption": "Splash — Seoul under a fracturing sky",
+      "prompt": "Cinematic wide vertical splash panel of the Seoul skyline at dusk seen from above the Han River, Namsan Tower at center, the entire sky above is split by a jagged obsidian Hollow Gate hovering motionless like a fracture in black glass with violet rune-light leaking from its edges, fine grey ash drifting down over the city like snow, distant red emergency lights flashing in skyscraper windows, no people visible, awe and dread."
+    },
+    {
+      "id": "02",
+      "size": "1024x1536",
+      "caption": "Civilians evacuating a narrow alley",
+      "prompt": "Wide street-level panel in a narrow Jongno alley, masked Korean civilians running away from camera toward a Bureau evacuation checkpoint in the distance, a small black security drone hovering overhead with a pulsing red light, hanami-style hanging signs above, evening, harsh red-and-blue emergency strobes reflecting off wet pavement."
+    },
+    {
+      "id": "03",
+      "size": "1024x1536",
+      "caption": "Close on Joon-woo's hands gripping a mop",
+      "prompt": "Tight close-up shot of a pair of slender pale teenage male hands gripping the wooden handle of a grey industrial mop in a tiled academy hallway. The cuff of a navy Bureau cadet uniform with grey trim is visible at the left wrist, deliberately frayed. Soft fluorescent overhead light, mop bucket out of focus in background."
+    },
+    {
+      "id": "04",
+      "size": "1024x1536",
+      "caption": "Joon-woo watches a TV broadcast",
+      "prompt": "Medium shot in a long tiled academy hallway. JOON-WOO_LOCK stands holding the mop, head tilted up at a ceiling-mounted CRT television to his right. Faint sweat at his hairline, the bone-white streak in his black hair catching the screen-glow. Empty hallway behind him, blue-grey ambient light from the TV."
+    },
+    {
+      "id": "05",
+      "size": "1024x1536",
+      "caption": "Inset — Bureau anchorwoman on the TV",
+      "prompt": "Tight in-screen view of a TV broadcast: a composed Korean anchorwoman in her thirties wearing a crimson blazer, behind her a stylized satellite map of central Seoul with a pulsing black mark over the city, news ticker along the bottom, slight CRT scanline texture."
+    },
+    {
+      "id": "06",
+      "size": "1024x1536",
+      "caption": "Father in the storeroom",
+      "prompt": "Cramped academy supply storeroom lit by a single hanging bulb. TAE_WOO_LOCK kneels and ties a rag around a leaking copper pipe along the back wall, looking up over his shoulder at his son. Cleaning supplies, stacked mop buckets, a metal shelf with detergent bottles. JOON-WOO_LOCK stands just inside the doorframe, head lowered. Warm yellow lamp light, deep shadows."
+    },
+    {
+      "id": "07",
+      "size": "1024x1536",
+      "caption": "Cadets boarding armored transports",
+      "prompt": "Exterior panel of an academy front courtyard at dusk. Three black armored Bureau transports idling in a row with white exhaust visible, ramps lowered. Korean cadets in white-and-crimson uniforms boarding in disciplined files. MIN_AH_LOCK is mid-stride toward the rear ramp of the lead transport, glancing back over her shoulder toward the academy's third-floor windows. Her ink-black cloak ripples in slow waves as if underwater. Cold blue twilight, red taillights."
+    },
+    {
+      "id": "08",
+      "size": "1024x1536",
+      "caption": "Joon-woo alone with a memory",
+      "prompt": "Storeroom interior, late evening. JOON-WOO_LOCK sits on an overturned grey mop bucket, knees apart, head down, clutching a small silver locket pendant in his right fist held against his chest. Behind him drawn as a barely-visible pencil-line ghost silhouette walking away from camera with a duffel bag: JOON_HO_LOCK rendered translucent and faint like a memory. A mug of cold tea on the floor beside Joon-woo. Single overhead bulb, long shadows, melancholy."
+    },
+    {
+      "id": "09",
+      "size": "1024x1536",
+      "caption": "A Hollow Beast crashes through the wall",
+      "prompt": "Hallway impact panel. The far end of an academy corridor explodes inward in a cloud of plaster dust and bent rebar. Stepping through the breach a massive wolf-like creature the size of a small car, its entire body made of swirling red-black smoke shot through with sparks of molten gold, six glowing red eyes in two rows of three, silhouette bleeding at the edges, fangs of crystallized smoke, snarling. Debris in midair, dust columns lit by a flickering fluorescent overhead. Pure horror beat."
+    },
+    {
+      "id": "10",
+      "size": "1024x1536",
+      "caption": "Joon-woo runs",
+      "prompt": "Dynamic action panel. JOON-WOO_LOCK in mid-sprint down the hallway toward camera, terror on his face, his broken mop handle thrown to the side mid-air. Behind him a single massive smoke-claw of the six-eyed wolf rakes the storeroom doorframe, splitting the wood, gold sparks flying. Motion blur lines, low-angle, scattered plaster dust."
+    },
+    {
+      "id": "11",
+      "size": "1024x1536",
+      "caption": "Joon-woo finds dead cadets",
+      "prompt": "Wider hallway crossing. JOON-WOO_LOCK skids to a stop, sneakers squealing, eyes huge. In the foreground against a row of dented metal lockers, two crumpled Korean teen cadets in Bureau uniforms with C-rank insignia lie motionless, uniforms wet-dark, eyes open and unseeing. A third cadet's pale hand in the corner of the panel still grips the snapped half of a metal baton. Flickering fluorescent strip light overhead, blue cold ambient."
+    },
+    {
+      "id": "12",
+      "size": "1024x1536",
+      "caption": "Min-ah enters and bisects the wolf",
+      "prompt": "Explosive action panel. MIN_AH_LOCK drops between camera and the six-eyed smoke wolf in a low crouch, both curved daggers in reverse grip, mid-follow-through of a diagonal slash. The wolf's head and front legs have just separated from its body along a clean diagonal cut, smoke unraveling into red-black wisps and gold sparks. Her ink-cloak flares out behind her like dispersing black water. JOON-WOO_LOCK is barely visible behind her, falling backward. Sharp speedlines, dramatic low angle."
+    },
+    {
+      "id": "13",
+      "size": "1024x1536",
+      "caption": "Min-ah grabs Joon-woo by the collar",
+      "prompt": "Tight two-shot. MIN_AH_LOCK has yanked JOON-WOO_LOCK up by the front of his uniform with her left fist, daggers held away in her right; she is glaring directly at him, scar on her left cheekbone catching the light, violet hair tips swinging. Joon-woo is on his toes, hands raised slightly, mouth half-open. Hallway smoking in the background, dust still settling."
+    },
+    {
+      "id": "14",
+      "size": "1024x1536",
+      "caption": "The floor cracks open — Throne Echo",
+      "prompt": "Wide vertical panel. The tiled hallway floor splits in a perfect six-meter circle directly under JOON-WOO_LOCK and MIN_AH_LOCK. Violet rune-light ignites along the seam in angular dead-alphabet glyphs. A spiral staircase of dark obsidian stone unwinds downward into a black void. Cold air gusts upward visibly, lifting hair and cloak edges. Floating mid-panel in faint gold serif text, the words read [THRONE ECHO DETECTED]. Both characters look down into the hole."
+    },
+    {
+      "id": "15",
+      "size": "1024x1536",
+      "caption": "Ryu leads the descent",
+      "prompt": "On the spiral obsidian staircase descending into darkness. RYU_LOCK in the foreground with his back to camera, charcoal greatcoat snapping behind him, his obsidian-and-gold gauntleted right arm raised, the plating seams glowing molten gold and lighting the steps below him. MIN_AH_LOCK follows two steps behind, daggers drawn. JOON-WOO_LOCK trails further back, one hand on the obsidian wall. Violet rune-light pulses along the stair edges."
+    },
+    {
+      "id": "16",
+      "size": "1536x1024",
+      "caption": "Wide — the Throne Hall",
+      "prompt": "Landscape wide-establishing shot of a vast subterranean throne hall. Twenty meters tall ceiling lost in darkness. Two rows of immense black-obsidian pillars marching into the distance. The floor is inlaid with concentric dulled gold rings under centuries of dust. At the far end raised on twelve stone steps stands a shattered obsidian throne, half of its tall back-piece missing as if cleaved off, draped in a long sweep of crimson silk that fades to black at the trailing hem. Violet rune-light hums in midair like dust motes. Three tiny figures (JOON-WOO_LOCK, MIN_AH_LOCK, RYU_LOCK) stand at the near end for scale. Awe, dread, ancient stillness."
+    },
+    {
+      "id": "17",
+      "size": "1024x1536",
+      "caption": "Inscription on the throne",
+      "prompt": "Tight close-up of an inscription carved into the front lip of the obsidian throne's seat: lines of an angular dead alphabet etched into the stone, dust caught in the grooves, faint residual violet glow. MIN_AH_LOCK's fingertip in the foreground hovering an inch above the carving, focused expression visible at the edge of the panel."
+    },
+    {
+      "id": "18",
+      "size": "1024x1536",
+      "caption": "The Herald descends from the dark",
+      "prompt": "Vertical horror panel. From the unseen darkness above the throne hall, HERALD_LOCK is unfolding itself downward toward the floor, all six arms extending and uncoiling like ribbons of red silk. The cracked porcelain mask catches the violet runelight. The crimson silk train still half-disappears into the dark above. The figure is mid-bow, head tilted forward courteously. JOON-WOO_LOCK and MIN_AH_LOCK in the foreground frozen, lit from above by the runelight. Spider-like silhouette."
+    },
+    {
+      "id": "19",
+      "size": "1024x1536",
+      "caption": "Ryu engages the Herald",
+      "prompt": "Brutal action panel. RYU_LOCK drives forward in a low explosive lunge, his obsidian-and-gold gauntleted right fist mid-swing in a horizontal arc, gauntlet plating fully ignited along every seam in molten gold light. Just behind HERALD_LOCK an obsidian pillar pulverizes into a spray of black shards from the shockwave of his strike. The Herald glides backward smoothly on its silk, untouched. Dust columns, gold sparks, low-angle camera. Sharp speedlines."
+    },
+    {
+      "id": "20",
+      "size": "1024x1536",
+      "caption": "Min-ah flanks",
+      "prompt": "MIN_AH_LOCK crosses behind HERALD_LOCK in a black smear of cloak-blur, both curved violet-blade daggers fully buried into the lower-back area of the Herald's crimson silk wrapping. The silk parts around the blades like water, no blood, no resistance. Two of the Herald's secondary back-arms are reversing at the elbow joints and snapping toward Min-ah with whip-like silk blades unfurling mid-motion. Snap-instant timing, gold sparks at impact, deep shadows."
+    },
+    {
+      "id": "21",
+      "size": "1024x1536",
+      "caption": "Ryu thrown into a pillar",
+      "prompt": "RYU_LOCK is flung backward through midair, charcoal greatcoat flaring, a long red-silk whip-blade trailing the diagonal cut across his chest, his obsidian-and-gold gauntlet plating visibly cracked along its forearm with hairline gold light leaking out. He's about to slam into an obsidian pillar behind him. Slight motion blur. Pain on his face, jaw set. Dust in the air."
+    },
+    {
+      "id": "22",
+      "size": "1024x1536",
+      "caption": "Joon-woo runs UP the dais",
+      "prompt": "Dynamic panel. JOON-WOO_LOCK sprints forward and up the twelve obsidian steps of the dais toward the shattered throne, arms pumping, the silver locket pendant on its cord lifted off his chest as if pulled forward by an invisible thread. He is not looking back. The throne fills the upper third of the panel, dark and waiting, its missing back-piece a gaping silhouette. Speedlines following him, violet runelight from the floor casting long shadows up the steps."
+    },
+    {
+      "id": "23",
+      "size": "1024x1536",
+      "caption": "Silk whip-blades pursue",
+      "prompt": "Four crimson-silk whip-blades unfurl across the throne hall from offscreen right, slicing two of the giant obsidian pillars cleanly in half along their diagonal arcs, the upper pillar halves beginning to topple in slow chunks. JOON-WOO_LOCK in the lower foreground, mid-stride up the steps toward the throne, not looking back. Massive scale, dust, suspended slow-motion debris."
+    },
+    {
+      "id": "24",
+      "size": "1024x1536",
+      "caption": "Joon-woo slips, sees the throne up close",
+      "prompt": "JOON-WOO_LOCK has slipped on a crumbled obsidian step halfway up the dais and gone down hard on his right knee, both hands flat on the cold stone. He looks up. The shattered obsidian throne fills his entire field of view from below — enormous, intricately carved with dead-alphabet glyphs along the armrests, and visibly HOLLOW: its missing back-piece a gaping vertical absence like a missing tooth. Tear in his left eye. Violet runelight from above."
+    },
+    {
+      "id": "25",
+      "size": "1024x1536",
+      "caption": "The whisper — gold serif text",
+      "prompt": "Extreme close on JOON-WOO_LOCK's face, lower half of frame, looking up. Floating in the upper half of the panel directly in front of his eyes, rendered as glowing gold serif text only he can see, a single word: \"Sit.\" The text is reflected faintly in his pupils. Soft lens-flare effect on the glyph. Background out of focus."
+    },
+    {
+      "id": "26",
+      "size": "1024x1536",
+      "caption": "Memory — Joon-ho in warmer light",
+      "prompt": "Soft warm-toned memory flashback panel, color palette shifted to golden hour. JOON_HO_LOCK at 19, on a sunlit school footpath in autumn, laughing as he ruffles the hair of a much smaller 10-year-old Joon-woo. Little Joon-woo wearing a school backpack, looking up at his brother with awe. Soft bokeh of yellow ginkgo leaves in the background. The silver locket pendant on Joon-ho's cord catches the sunlight. Warm, tender, nostalgic."
+    },
+    {
+      "id": "27",
+      "size": "1024x1536",
+      "caption": "Joon-woo sits on the throne",
+      "prompt": "JOON-WOO_LOCK has pulled himself up the last step and is in the act of seating himself on the obsidian throne, both hands still gripping the carved armrests, the hem of his frayed cadet uniform just settling against the cold stone seat. Slight downward tilt of his head. Behind him the missing back-piece of the throne forms a vertical void of pure black. Soft violet glow from the dead-alphabet armrest carvings. Quiet, weighty moment, dust motes suspended."
+    },
+    {
+      "id": "28",
+      "size": "1536x1024",
+      "caption": "Cataclysm — energy detonates outward",
+      "prompt": "Wide landscape destruction panel. A massive ring of black-and-gold cursed energy detonates outward from the throne where JOON-WOO_LOCK is seated, expanding through the hall as a shockwave at the moment of impact. HERALD_LOCK is being flung backward across the hall, all six silk arms splayed, cracked porcelain mask facing camera. MIN_AH_LOCK is knocked flat against the floor, cloak fanning around her like a black corona. RYU_LOCK shields his face with his cracked obsidian-and-gold gauntlet. Obsidian shards and gold sparks suspended midair. Joon-woo at center on the throne, calm, only his hair lifted by the wind."
+    },
+    {
+      "id": "29",
+      "size": "1024x1536",
+      "caption": "The System window appears",
+      "prompt": "Vertical panel. JOON-WOO_LOCK seated on the obsidian throne in three-quarter profile facing camera, his molten gold eyes locked forward. Floating mid-air in the foreground directly in front of him: a translucent rectangular gold-bordered SYSTEM window rendered in elegant carved Iseolan court text style, contents readable: \"[BINDING CONFIRMED] / Vessel: THRONE OF ISEOL (full regalia) / Bearer: Han Joon-woo / Provisional Title: Sovereign / Subjects bound: 0 / Warning. The Throne is hollow. Fill it.\" The window casts a soft gold reflection on Joon-woo's face. Dust still settling in the hall."
+    },
+    {
+      "id": "30",
+      "size": "1024x1536",
+      "caption": "Cliffhanger splash — Kneel",
+      "prompt": "Final-page vertical splash panel. JOON-WOO_THRONE_ACTIVE_LOCK seated dead-center on the shattered obsidian throne, posture straight, hands resting on the armrests, eyes molten gold and expression blank. The throne's missing back-piece behind him is filled by a swelling cloud of black-and-gold cursed energy that suggests a phantom restored throne back. At the foot of the twelve-step dais, two translucent Iseolan soldier-figures in archaic lamellar armor have risen from pooling shadow on the floor and are kneeling on one knee with heads bowed — his first subjects, rendered ghost-blue. In the middle distance of the hall HERALD_LOCK is on the ground, propped up on three of its arms, the vertical crack in its porcelain mask now visibly longer and branching. Camera tilted slightly upward toward the throne. A single word balloon, restrained typography: \"Kneel.\" Awe, terror, ascension."
+    }
+  ]
+}
