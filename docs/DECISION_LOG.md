@@ -6,21 +6,77 @@ Architecture and engineering decisions with rationale. AI reads this before prop
 
 ---
 
-<!-- AI fills this in during onboarding and adds entries automatically as you build. -->
-<!-- Example entry: -->
+## DEC-001: React SPA + Tailwind, no backend
 
-<!--
-## DEC-001: Chose SwiftUI over UIKit
+**Date**: 2026-05-24
 
-**Date**: 2025-11-15
+**Context**: Brand-new repo. User asked for "a CRM app like QuoteIQ for my personal pressure washing business." Single owner, mobile-first usage on a phone in the field, no team collaboration.
 
-**Context**: Starting a new iOS app. Need to choose between SwiftUI and UIKit.
+**Decision**: Build as a single-page React + TypeScript + Tailwind app via Vite. No server. All data lives in IndexedDB (Dexie) in whatever browser the owner uses.
 
-**Decision**: SwiftUI for all UI code.
+**Rationale**:
+- Mobile + desktop with one codebase.
+- Deploys to any static host (Vercel / GitHub Pages / Netlify free tier) — zero ongoing cost.
+- No login required, no shared state, no concurrency issues.
+- The user explicitly chose "Mobile-friendly web app" + "Local-only browser storage" in onboarding.
 
-**Rationale**: Modern declarative framework, better AI code generation support, less boilerplate. The app doesn't need any UIKit-only features.
--->
+**Trade-offs**: No cross-device sync. Mitigated by JSON export/import (with photos embedded) in Settings.
 
 ---
 
-<!-- New decisions are added below by AI as you build. -->
+## DEC-002: Dexie over raw IndexedDB / localStorage
+
+**Date**: 2026-05-24
+
+**Context**: Need to store customers, services, quotes, invoices, jobs, photos. Photos are blobs and can exceed the ~5 MB localStorage cap.
+
+**Decision**: Dexie 4 (with `dexie-react-hooks` for reactive `useLiveQuery`).
+
+**Rationale**:
+- IndexedDB is the only browser store that can hold image Blobs.
+- Dexie gives ergonomic typed tables + transactions + live queries that automatically re-render React components on writes.
+- Schema versioning is built in.
+
+---
+
+## DEC-003: Print-to-PDF instead of a PDF library
+
+**Date**: 2026-05-24
+
+**Context**: Quotes and invoices need a "send-able" document for customers.
+
+**Decision**: Render a clean document in HTML and rely on the browser's "Print to PDF" feature, governed by a small `@media print` block that hides navigation and action buttons.
+
+**Rationale**:
+- Saves ~250 KB by skipping jsPDF / pdfmake.
+- Works identically on iOS Safari, Android Chrome, and desktop.
+- HTML output stays editable / themable.
+
+**Revisit if**: Owner wants in-app "Send PDF" via mailto:, in which case we'll add jsPDF behind a setting.
+
+---
+
+## DEC-004: Quote → Invoice clones line items (new IDs), doesn't reference them
+
+**Date**: 2026-05-24
+
+**Context**: When a customer accepts a quote and we convert to an invoice, what's the relationship?
+
+**Decision**: Clone the quote's line items into the invoice with new IDs. Keep a one-way `invoice.quoteId` reference for traceability. Editing the invoice never changes the quote.
+
+**Rationale**: Quotes and invoices represent two different points in time. The owner may adjust line items on the invoice (add a scope change, apply a discount) without rewriting the historical quote.
+
+---
+
+## DEC-005: Photos are compressed to ≤1600px JPEG before storage
+
+**Date**: 2026-05-24
+
+**Context**: Photos taken from phone cameras are routinely 4–8 MB each. With multiple before/after shots per job, the IndexedDB store would balloon and exports would become huge.
+
+**Decision**: Run every uploaded image through an HTML canvas resize to max 1600px on the long edge, encode as JPEG quality 0.82, then store the Blob in Dexie.
+
+**Rationale**:
+- 1600px is plenty for portfolio / proof-of-work use.
+- Typical resulting size: 150-350 KB per photo.
+- Keeps JSON backups reasonable (photos are base64-embedded).
