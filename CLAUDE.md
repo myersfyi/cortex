@@ -1,8 +1,8 @@
-# [Your App Name]
+# DirtNap CRM
 
-<!-- AI fills this in during onboarding. You don't need to edit this manually. -->
+Mobile-friendly web CRM (React + TypeScript + Tailwind + Dexie/IndexedDB) for **DirtNap Pressure Washing** — customers, quotes, invoices, scheduling, before/after photos. All data lives locally in the browser; no backend.
 
-[One-line app description: platform, framework, what it does.]
+Run locally: `npm install && npm run dev` (Vite at http://localhost:5173). Build: `npm run build`. Tests: `npm test`.
 
 ## Folder Map
 

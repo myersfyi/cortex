@@ -29,11 +29,12 @@ serviceAccountKey.json
 # Pods/
 
 # --- JavaScript / TypeScript ---
-# node_modules/
-# dist/
-# build/
-# .next/
-# coverage/
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.tsbuildinfo
 
 # --- Python ---
 # __pycache__/
